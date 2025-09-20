@@ -1,0 +1,18 @@
+pac32025.html
+<html>
+    <head>activity 3</head>
+    <title>project</title>
+    <table border="1">
+    <tr>
+        <th>Head 1</th>
+        <th>Head 2</th>
+        <td>2^2 = 4</td>
+        <td>3^2 = 9</td>
+    </tr>
+    <table border="2">
+        <tr>
+         <th>Head 3</th>
+        <th>Head 4</th>
+        <td>4^2 = 16</td>
+        <td>5^2 = 25</td>
+</html>
